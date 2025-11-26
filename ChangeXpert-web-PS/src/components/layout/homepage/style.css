@@ -1,0 +1,254 @@
+.hero-section {
+  min-height: 60vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.feature-icon {
+  transition: transform 0.3s ease;
+}
+
+.hover-card:hover .feature-icon {
+  transform: scale(1.1);
+}
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.navbar-brand {
+  color: #043c86 !important;
+}
+
+.bg-primary {
+  background-color: #043c86 !important;
+}
+
+.btn-primary {
+  background-color: #043c86;
+  border-color: #043c86;
+}
+
+.btn-primary:hover {
+  background-color: #043c86;
+  border-color: #043c86;
+}
+
+.btn-outline-primary {
+  color: #043c86;
+  border-color: #043c86;
+}
+
+.btn-outline-primary:hover {
+  background-color: #043c86;
+  border-color: #043c86;
+}
+
+/* Book a Demo Button */
+.book-demo-btn {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  z-index: 999;
+  transform: translateY(-50%);
+  transform-origin: left center;
+  cursor: pointer;
+}
+
+.book-demo-content {
+  background-color: #ffb300;
+  color: #164c53;
+  padding: 6px 20px 6px 16px;
+  font-weight: bold;
+  border-top-right-radius: 0px;
+  border-bottom-right-radius: 0px;
+  clip-path: polygon(0 0, 100% 0, 85% 50%, 100% 100%, 0 100%);
+  text-align: left;
+}
+
+.book-demo-small {
+  font-size: 0.75rem;
+}
+
+.book-demo-big {
+  font-size: 1.1rem;
+  font-weight: bolder;
+}
+
+.hero-container {
+  min-height: 100vh;
+  background-color: #030303;
+}
+
+.hero-bg-blur {
+  background: linear-gradient(
+    to bottom right,
+    rgba(99, 102, 241, 0.05),
+    transparent,
+    rgba(244, 114, 182, 0.05)
+  );
+  filter: blur(64px);
+}
+
+.hero-bottom-gradient {
+  background: linear-gradient(to top, #164c53, transparent, #3bb6ba);
+  pointer-events: none;
+}
+
+.badge-custom {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.text-gradient-white {
+  background: linear-gradient(to bottom, #fff, rgba(255, 255, 255, 0.8));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-mixed {
+  background: linear-gradient(
+    to right,
+    #c7d2fe,
+    rgba(255, 255, 255, 0.9),
+    #fda4af
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.elegant-shape {
+  backdrop-filter: blur(2px);
+  border: 2px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 32px 0 rgba(255, 255, 255, 0.1);
+  position: relative;
+}
+
+.elegant-shape::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(255, 255, 255, 0.2),
+    transparent 70%
+  );
+}
+
+/* Position utilities (replace Tailwind's responsive % left/right) */
+.shape-left-1 {
+  top: 15%;
+  left: -10%;
+}
+@media (min-width: 768px) {
+  .shape-left-1 {
+    left: -5%;
+    top: 20%;
+  }
+}
+
+.shape-right-1 {
+  top: 70%;
+  right: -5%;
+}
+@media (min-width: 768px) {
+  .shape-right-1 {
+    right: 0%;
+    top: 75%;
+  }
+}
+
+.shape-left-2 {
+  bottom: 5%;
+  left: 5%;
+}
+@media (min-width: 768px) {
+  .shape-left-2 {
+    bottom: 10%;
+    left: 10%;
+  }
+}
+
+.shape-right-2 {
+  top: 10%;
+  right: 15%;
+}
+@media (min-width: 768px) {
+  .shape-right-2 {
+    top: 15%;
+    right: 20%;
+  }
+}
+
+.shape-left-3 {
+  top: 5%;
+  left: 20%;
+}
+@media (min-width: 768px) {
+  .shape-left-3 {
+    top: 10%;
+    left: 25%;
+  }
+}
+
+/* Fill colors */
+.fill-rose {
+  width: 8px;
+  height: 8px;
+  background-color: rgba(244, 114, 182, 0.8);
+  border-radius: 50%;
+}
+.course-btn {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.course-btn:hover {
+  background-color: #ffffff;
+  color: #164c53;
+  font-weight: 600;
+}
+
+.course-btn-text {
+  transition: color 0.9s ease;
+}
+
+.course-btn-text:hover {
+  color: #164c53;
+  font-weight: 600;
+}
+.benefit-wrapper {
+  border-bottom: 0.5px solid #154a50;
+  margin-bottom: 30px;
+}
+
+/* Mobile responsive css */
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 60vh;
+  }
+
+  .display-4 {
+    font-size: 2rem;
+  }
+
+  .book-demo-btn {
+      top: 20% !important;
+  }
+  .book-demo-big{
+    font-size: 0.75rem !important;
+  }
+}
