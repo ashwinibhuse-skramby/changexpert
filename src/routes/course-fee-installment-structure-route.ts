@@ -1,0 +1,16 @@
+import express from 'express';
+import CourseFeeInstallmentStructureController from '../controllers/course-fee-installment-structure-controller';
+import { authenticateToken } from '../middlewares/auth-middleware';
+
+const courseFeeInstallmentStructureRouter = express.Router();
+
+courseFeeInstallmentStructureRouter.post('/', authenticateToken, CourseFeeInstallmentStructureController.createCourseFeeInstallmentStructure);
+courseFeeInstallmentStructureRouter.get('/', authenticateToken, CourseFeeInstallmentStructureController.findAllCourseFeeInstallmentStructures);
+courseFeeInstallmentStructureRouter.get('/:courseFeeInstallmentStructureId', authenticateToken, CourseFeeInstallmentStructureController.findCourseFeeInstallmentStructureById);
+courseFeeInstallmentStructureRouter.put('/:courseFeeInstallmentStructureId', authenticateToken, CourseFeeInstallmentStructureController.updateCourseFeeInstallmentStructureById);
+courseFeeInstallmentStructureRouter.delete('/:courseFeeInstallmentStructureId', authenticateToken, CourseFeeInstallmentStructureController.deleteCourseFeeInstallmentStructureById);
+courseFeeInstallmentStructureRouter.post('/delete/multiple-course-fee-installments', authenticateToken, CourseFeeInstallmentStructureController.deleteMultipleCourseFeeInstallmentStructureById);
+courseFeeInstallmentStructureRouter.get('/find/all-deleted-course-fee-installments', authenticateToken, CourseFeeInstallmentStructureController.findAllDeletedCourseFeeInstallmentStructures);
+courseFeeInstallmentStructureRouter.put('/restore/:courseFeeInstallmentStructureId', authenticateToken, CourseFeeInstallmentStructureController.restoreCourseFeeInstallmentStructureById);
+
+export default courseFeeInstallmentStructureRouter;
