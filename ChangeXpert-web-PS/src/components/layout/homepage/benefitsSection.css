@@ -1,0 +1,56 @@
+/* Smooth transition on card */
+.benefit-card {
+  transition: all 0.4s ease-in-out;
+  background: #f8f9fc;
+  border-radius: 12px;
+}
+
+/* On hover: card scales slightly & bg gradient shows */
+.benefit-card:hover {
+  /* transform: translateY(-8px); */
+  /* background: linear-gradient(to bottom right, #f3f3fe, #00b7b7); */
+  /* background-color: #164c53;  */
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.1);
+}
+
+/* Overlay hover effect */
+.hover-overlay {
+  transition: opacity 0.4s ease-in-out;
+  background: linear-gradient(to top, rgba(13, 110, 253, 0.05), transparent);
+  z-index: 0;
+}
+
+/* Hover bar */
+.hover-bar {
+  width: 4px;
+  height: 100%;
+  background-color: transparent;
+  border-radius: 0 8px 8px 0;
+  transition: background-color 0.4s ease-in-out;
+  left: 0;
+  top: 0;
+  bottom: 0;
+}
+
+/* When card is hovered, show blue bar */
+.benefit-card:hover .hover-bar {
+  background-color: #ff3130;
+}
+
+/* Image style */
+.benefit-icon {
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+/* Title formatting */
+.card-body h5 {
+  font-size: 1.1rem;
+}
+
+/* Paragraph styling */
+.card-body p {
+  color: #6c757d;
+}
